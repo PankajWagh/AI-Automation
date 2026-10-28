@@ -18,7 +18,7 @@ vectorstore = FAISS.from_documents(chunks, embeddings)
 
 # Build RetrievalQA chain
 qa = RetrievalQA.from_chain_type(
-    llm=ChatOpenAI(model="gpt-4"),
+    llm=ChatOpenAI(model="gpt-4.1-mini"),
     chain_type="stuff",
     retriever=vectorstore.as_retriever()
 )
